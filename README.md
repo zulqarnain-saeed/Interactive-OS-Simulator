@@ -269,7 +269,7 @@ During each tick:
 
 ## Compilation
 
-Compile the project using G++:
+Compile the project from the repository root using G++. The current entry-point file is named `main11.cpp`; include it when building.
 
 ```bash
 g++ -std=c++11 *.cpp -o OSSimulator
@@ -356,3 +356,5 @@ You are welcome to study, modify, and extend the project for learning and academ
 Bachelor of Science in Computer Science
 
 Object-Oriented Programming Semester Project
+
+> Note: `main11.cpp` is the current entry-point filename in this repository. Rename it only together with any build documentation or scripts that reference it.
